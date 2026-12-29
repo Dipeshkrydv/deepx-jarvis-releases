@@ -18,7 +18,7 @@
 - **Latest APK (`10.64 MB`):** [DeepX-Jarvis-v4.7.0.apk](https://github.com/Dipeshkrydv/deepx-jarvis-releases/releases/download/v4.7.0/DeepX-Jarvis-v4.7.0.apk)
 - **All Releases:** [Releases page](https://github.com/Dipeshkrydv/deepx-jarvis-releases/releases)
 - **Requirements:** Android `8.0+` (`arm64-v8a`, `armeabi-v7a`, `x86_64`, `x86`)
-- **SHA-256:** `b8b50d197dd51a8c95c1d27e7feaed75eef20b455674e13e43c99b2873437df1`
+- **SHA-256:** `e2caa1f0fc4ce4b1ac2b945aa349e96de1772362b089cb66aa10c71c7394bad0`
 
 ---
 
@@ -36,9 +36,9 @@ In `v4.7.0`, DeepX fixes Android 12–16 Accessibility binding (`exported="true"
 
 If Android still shows **"Restricted setting"** on a sideloaded APK (Android's OS rule for browser/WhatsApp APK installs):
 
-1. In DeepX, tap **Screen Control (Accessibility)** → open **Deepx Screen Control** *(on Oppo/Realme/OnePlus: Settings → Additional settings → Accessibility → Downloaded apps)*.
-2. Tap the switch **once** → Android shows **"Restricted setting"** → tap **OK**. *(This unlocks the hidden `⋮` menu!)*
-3. Return to DeepX and tap **Open App Info (⋮)** → tap **`⋮` (top right)** *(on Android 15/16, also check inside **Permissions** or tap **Force Stop** then reopen App Info)* → **Allow restricted settings** → confirm your PIN/fingerprint.
+1. In DeepX, tap **Screen Control (Accessibility)** → tap **Deepx Screen Control** *(on Oppo/Realme/OnePlus: Settings → Additional settings → Accessibility → Downloaded apps)*.
+2. Tap it **once** → Android shows **"Restricted setting"** (Android 13–14) or **"App was denied access"** (Android 15–16) → tap **OK / Close**. *(This unlocks the hidden `⋮` menu in App Info!)*
+3. Return to DeepX — the unlock popup opens automatically! Tap **Open App Info (⋮)** → tap **`⋮` (top right)** → **Allow restricted settings** → confirm your PIN/fingerprint.
 4. Go back to **Screen Control → Deepx Screen Control** and toggle it **ON**.
 
 *(On Android 15/16 phones where the manufacturer completely removed `⋮`, uninstall DeepX, install **APKMirror Installer** or **SAI — Split APKs Installer** from Google Play, and install `DeepX-Jarvis-v4.7.0.apk` through it.)*
